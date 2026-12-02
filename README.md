@@ -1,24 +1,38 @@
-# Colegio-Ubuntu
-Trabajo realizado en el IDE code::blocks, en el lenguaje de C.
-No es necesaria ninguna dependecia, unicamente del IDE que corra C
+<p align="center"><img src="docs/assets/banner.svg" width="100%" alt="Colegio Ubuntu: Console app that registers and counts students by level"></p>
 
-## Contenido del repositorio
+A console program in C for a school case, Colegio Ubuntu, that registers students and counts them by level. It was written in May 2021 in Code::Blocks as coursework at Universidad Distrital Francisco José de Caldas. The assignment asked for counters, accumulators and arrays, and did not allow `struct`.
 
-- Proyecto en c y su ejecutable
+> **Status:** finished in 2021. Kept as an archive; not maintained.
 
-- Proyecto en c pero con el codigo comentariado para enterder su funcionamiento
+## What it does
 
-- 1 PDF, Manual de usuario.
+- Menu with four options: register students, list students, show totals, exit.
+- Asks how many students to enter, then each one's name, ID number and level: primary (*Primaria*), middle (*Básica Media*) or upper (*Básica Superior*).
+- Checks that names have letters only, IDs have digits only and the level is 1, 2 or 3.
+- Lists all registered students in a table.
+- Shows the total, the count per level and the percentage of each level.
 
-## Descripcion del proyecto
+## Stack
 
-Problema: El colegio Ubentu necesita automatizar el proceso ed conteo t categorizacion de estudiantes, para lo cual, es necesario implementar un sofware que inicialmente solicite la cantidad de estudiantes que se van a evaluar, posteriormente se debe de ingresar el nivel al que pertenece el estudiante, su nombre y numero de identificacion, para lo cual se debe tener en cuenta los siguientes niveles:
+C · Code::Blocks · no external libraries
 
-- *Primaria
-- *Basica Media
-- *Basica Superior
+## Run it
 
-En consecuencia, se debe de llevar un registro de cuantos estudiantes pertenecen a cada categoria y calcular cual es el procentaje de cada una de estas frente al total de estudiantes registrados.
-Adicionalmente, se debe mostrar un consolidado con los nombres de todos los estudiantes resgistrados, su numero de identifiacion y el nivel al que pertenecen.
+Untested since 2021. Windows only: the code uses `conio.h` and `system("cls")`.
 
-Nota; Es necesario validar que los daros que esta ingresanfo el usuario por consola se ajuste a los rangos y categorias solicitados. Para el ejercicio es necesario usar contadores y acumuladores, no se deben usar struct. *Es obligatorio el uso de arreglos*.
+- Open either `.c` file in Code::Blocks and run it, or
+- run the committed build: `Codigo sin Comentarios/Sin comentarios.exe`.
+
+The [user manual](Manual%20de%20usuario.pdf) (Spanish) walks through each menu option.
+
+## Structure
+
+```
+Codigo sin Comentarios/   source, object file and .exe
+Codigo Comentariado/      same program with explanatory comments
+Manual de usuario.pdf     user manual (Spanish)
+```
+
+## Credits
+
+Carlos Mora.
